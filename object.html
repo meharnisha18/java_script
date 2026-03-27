@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>object</title>
+</head>
+
+<body>
+    <h2> objectfunction</h2>
+    <script>
+        // acess object value//
+        const person = {
+            name: "nisha",
+            age: 25,
+            city: "chennai"
+        };
+        document.writeln(person.name + "<br>");
+
+        document.writeln(person["city"] + "<br>");
+
+        // add or upade//
+
+        person.job = "delveloper";
+        person.age = 25;
+
+        document.writeln(person.job + "<br>");
+        document.writeln(person.age + "<br>");
+        for (let key in person) {
+            document.writeln(key + ":" + person[key] + "<br>");
+
+        }
+        //spread with array//
+        document.writeln("spread array" + "<br>")
+        const arr1 = [1, 2, 3];
+        const arr2 = [4, 5];
+        const all = [...arr1, ...arr2];
+        document.writeln(all);
+    </script>
+</body>
+
+</html>

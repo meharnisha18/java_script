@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ATM Program</title>
+</head>
+<center>
+<body>
+
+<h2>ATM Program</h2><br>
+<button><h3>DEPOSIT</h3></button><br>
+<button><h3>Withdraw</h3></button><br>
+<button><h3>Balance</h3></button>
+
+<script>
+
+let balance = 50000;
+let correctPin = 7863;
+
+let pin = prompt("Enter your PIN");
+
+if(pin == correctPin)
+{
+
+    let choice = prompt("Choose option: deposit / withdraw / balance");
+
+    if(choice == "deposit")
+    {
+        let amount = prompt("Enter deposit amount");
+        balance = balance + Number(amount);
+        alert("Deposit successful. Balance: " + balance);
+    }
+
+    if(choice == "withdraw")
+    {
+        let amount = prompt("Enter withdraw amount");
+
+        if(amount <= balance)
+        {
+            balance = balance - amount;
+            alert("Withdraw successful. Balance: " + balance);
+        }
+        else
+        {
+            alert("Insufficient balance");
+        }
+    }
+
+    if(choice == "balance")
+    {
+        alert("Your balance is: " + balance);
+    }
+
+}
+else
+{
+    alert("Wrong PIN");
+}
+
+</script>
+</center>
+
+</body>
+</html>
+
+

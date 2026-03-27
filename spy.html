@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Spy Number</title>
+</head>
+
+<body>
+
+    <script>
+        let num = prompt("Enter a number:");
+        let temp = num;
+        let sum = 0;
+        let product = 1;
+
+        while (temp > 0) {
+            let rem = temp % 10;
+            sum += rem;
+            product *= rem;
+            temp = Math.floor(temp / 10);
+        }
+
+        if (sum == product) {
+            alert("It is a Spy Number");
+        } else {
+            alert("It is NOT a Spy Number");
+        }
+    </script>
+
+</body>
+
+</html>

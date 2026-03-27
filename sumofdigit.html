@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sum of Digits</title>
+</head>
+
+<body>
+
+    <script>
+        let num = parseInt(prompt("Enter a number:"));
+        let sum = 0;
+
+        while (num > 0) {
+            let digit = num % 10; // get last digit
+            sum = sum + digit; // add digit
+            num = Math.floor(num / 10); // remove last digit
+        }
+
+        document.write("Sum of digits = " + sum);
+    </script>
+
+</body>
+
+</html>

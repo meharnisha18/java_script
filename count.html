@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Count Digits</title>
+</head>
+<center>
+
+    <body>
+
+        <script>
+            let num = parseInt(prompt("Enter a number:"));
+            let count = 0;
+
+            while (num > 0) {
+                num = Math.floor(num / 10); // remove last digit
+                count++; // increase count
+            }
+
+            document.write("Total digits = " + count);
+        </script>
+</center>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>caculate</title>
+</head>
+
+<body>
+    <script>
+        let a = prompt("enter first number");
+        let b = prompt("enter second number");
+        let op = prompt("enter  add sub multi div");
+        switch (op) {
+            case "add":
+                {
+                    document.write("add=" + (a + b));
+                    break;
+                }
+            case "sub":
+                {
+
+                    document.write("sub=" + (a - b));
+                    break;
+                }
+
+            case "multi":
+                {
+
+                    document.write("multi=" + (a * b));
+                    break;
+                }
+            case "div":
+                {
+
+                    document.write("div=" + (a / b));
+                    break;
+                }
+            default:
+                {
+
+                    document.write("invalid");
+                }
+        }
+    </script>
+</body>
+
+</html>

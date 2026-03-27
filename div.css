@@ -1,0 +1,21 @@
+.d1 {
+    background-image: url("Tulips.jpg");
+    color: lightcoral;
+    font-size: 22px;
+    text-align: center;
+    text-decoration: dashed;
+    width: 500px;
+    height: 700px;
+    padding-top: 40px;
+}
+
+.d2 {
+    background-image: url("Desert.jpg");
+    color: lightcoral;
+    font-size: 22px;
+    text-align: center;
+    text-decoration: dashed;
+    width: 500px;
+    height: 700px;
+    padding-top: 40px;
+}

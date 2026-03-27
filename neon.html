@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Neon Number</title>
+</head>
+
+<body>
+    <center>
+
+    <script>
+        let num = prompt("Enter a number:");
+        let square = num * num;
+        let sum = 0;
+
+        while (square > 0) {
+            sum += square % 10;
+            square = Math.floor(square / 10);
+        }
+
+        if (sum == num) {
+            alert("It is a Neon Number");
+        } else {
+            alert("It is NOT a Neon Number");
+        }
+    </script>
+
+</body>
+
+</html>
